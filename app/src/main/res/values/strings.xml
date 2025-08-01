@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ProfileApp</string>
+    <string name="profile_picture">صورة الملف الشخصي</string>
+    <string name="edit_profile">تعديل الملف الشخصي</string>
+    <string name="user_name">Mohammed Askari</string>
+    <string name="user_email">AskMoh@gmail.com</string>
+    <string name="user_migor">الكلية: علوم الحاسوب</string>
+    <string name="user_sep">القسم: تقنية المعلومات</string>
+    <string name="user_sec">المستوى: رابع</string>
+</resources>
